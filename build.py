@@ -48,7 +48,7 @@ f'''<h1>LUMI Support</h1><p>Questions, bugs or ideas? Write to {MAIL}. Please in
 <li><b>Restore purchases:</b> Open the shop and tap "Restore purchases". It restores one-time purchases (the Starter Bag) from your Apple or Google account. Coin packs and the Wall Set are consumable: once the coins or boosts are credited they live on your device and cannot be restored after uninstalling.</li>
 <li><b>A purchase did not arrive:</b> Restart the game while online; unfinished purchases are delivered at launch. For receipts and refunds use your store account's purchase history; refunds are handled by Apple or Google.</li>
 <li><b>How do coins work?</b> You earn coins by finishing levels (more for stars and efficient solutions). You spend them on boosts and hints. You can also buy coin packs, but you never have to.</li>
-<li><b>Hints and boosts:</b> Stuck? Open the help tray for a written hint, a first-move marker or the full solution. They are free in the first 30 levels and cost coins afterwards. Watching a solution earns no stars, coins or streak.</li>
+<li><b>Hints and boosts:</b> Stuck? Open the Boosts tab for a written hint, a first-move marker or the full solution. They are free in the first 30 levels and cost coins afterwards. Watching a solution earns no stars, coins or streak.</li>
 <li><b>Lives:</b> From level 31 an optional lives mode can be switched on in Settings. A life comes back every 20 minutes. You can switch back to unlimited tries at any time. Lives cannot be bought.</li>
 <li><b>Notifications:</b> The game does not send notifications.</li>
 <li><b>Language and sound:</b> Open Settings from the home screen.</li></ul><p><a href="../">Back</a> · <a href="../privacy/">Privacy Policy</a></p>''','index.tr.html','Türkçe','../')
@@ -58,7 +58,7 @@ f'''<h1>LUMI Destek</h1><p>Sorunuz, bulduğunuz bir hata ya da öneriniz mi var?
 <li><b>Satın alımları geri yükleme:</b> Mağazayı açıp "Satın alımları geri yükle"ye dokunun. Tek seferlik satın almalar (Başlangıç Çantası) Apple ya da Google hesabınızdan geri gelir. Coin paketleri ve Duvar Seti tüketilebilir: coin ve yardımlar hesabınıza yazıldıktan sonra cihazınızda durur; oyunu kaldırdıktan sonra geri yüklenemez.</li>
 <li><b>Satın alma ulaşmadı:</b> Oyunu çevrimiçiyken yeniden başlatın; yarım kalan satın almalar açılışta teslim edilir. Makbuz ve iade için mağaza hesabınızın satın alma geçmişini kullanın; iadeleri Apple ya da Google yapar.</li>
 <li><b>Coin nasıl çalışır?</b> Bölüm bitirerek coin kazanırsınız (yıldız ve verimli çözümle daha fazla). Coini yardımlara ve ipuçlarına harcarsınız. İsterseniz coin paketi de alabilirsiniz; almak zorunda değilsiniz.</li>
-<li><b>İpucu ve yardımlar:</b> Takıldıysanız yardım çekmecesinden yazılı ipucu, ilk hamle işareti ya da tam çözümü açın. İlk 30 bölümde ücretsizdir, sonra coin harcar. Çözüm izlemek yıldız, coin ya da seri kazandırmaz.</li>
+<li><b>İpucu ve yardımlar:</b> Takıldıysanız Yardımlar sekmesinden yazılı ipucu, ilk hamle işareti ya da tam çözümü açın. İlk 30 bölümde ücretsizdir, sonra coin harcar. Çözüm izlemek yıldız, coin ya da seri kazandırmaz.</li>
 <li><b>Canlar:</b> 31. bölümden itibaren Ayarlar'dan isteğe bağlı can modu açılabilir. Her 20 dakikada bir can gelir. İstediğiniz an sınırsız denemeye dönebilirsiniz. Can satın alınamaz.</li>
 <li><b>Bildirimler:</b> Oyun bildirim göndermez.</li>
 <li><b>Dil ve ses:</b> Ana ekrandan Ayarlar'ı açın.</li></ul><p><a href="../index.tr.html">Geri</a> · <a href="../privacy/index.tr.html">Gizlilik Politikası</a></p>''','index.html','English','../')
